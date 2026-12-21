@@ -67,7 +67,7 @@ cp -r /tmp/dezz-skills/skills/pocketbase-react .claude/skills/
 | [`pocketbase-auth-otp`](./skills/pocketbase-auth-otp/SKILL.md) | Routing PocketBase auth emails to frontend routes and implementing rate-limited, bcrypt-hashed phone OTP verification with a console dev fallback. |
 | [`pocketbase-admin-audit-pagination`](./skills/pocketbase-admin-audit-pagination/SKILL.md) | Immutable audit logging, standardized pagination/filter/sort contracts, N+1-free batch record loading, and composite SQLite indexes. |
 | [`marketplace-trust-and-moderation`](./skills/marketplace-trust-and-moderation/SKILL.md) | Two-level verification tiers/badges, listing lifecycle & automated checks, off-platform payment interstitials, messaging guardrails, plans/boosts/forfeiture, moderation UX, and policy pages. |
-| [`feature-doc-and-status-workflow`](./skills/feature-doc-and-status-workflow/SKILL.md) | Lightweight per-feature documentation, implementation status tracking, and feature-sized Conventional Commits. |
+| [`feature-doc-and-status-workflow`](./skills/feature-doc-and-status-workflow/SKILL.md) | Lightweight per-feature docs, bug reports with fix status (`docs/bugs/`), living onboarding-to-final-state app flows (`docs/flows/`), cross-linked status tracking, and Conventional Commits. |
 | [`commit-convention`](./skills/commit-convention/SKILL.md) | Conventional Commits format, semantic version bump rules, breaking change syntax, and PR title conventions. (Original [`commit.md`](./commit.md) is kept at the repo root.) |
 
 ## Contributing
