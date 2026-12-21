@@ -55,6 +55,7 @@ cp -r /tmp/dezz-skills/skills/pocketbase-react .claude/skills/
 
 | Skill | Description |
 | :--- | :--- |
+| [`react-tanstack-setup`](./skills/react-tanstack-setup/SKILL.md) | Backend-agnostic React / TanStack Start setup: per-request `QueryClient`, Axios client factory & error formatting, Zustand hydration-safe auth mirror, protected routes with safe redirects, React Hook Form + Zod, shadcn/ui + ReUI, authenticated `Blob` file previews, server-paginated TanStack Tables with URL state, and `tsgo`. |
 | [`pocketbase-react`](./skills/pocketbase-react/SKILL.md) | Integrating PocketBase with React / TanStack Start: SSR-safe clients, dual SDK/Axios access, TanStack Query, Zustand auth mirroring, protected routes, dual admin/superuser login, React Hook Form + Zod, file previews, and server-paginated TanStack Tables. |
 
 ### Framework-agnostic
