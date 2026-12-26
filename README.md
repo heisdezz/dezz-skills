@@ -70,6 +70,7 @@ cp -r /tmp/dezz-skills/skills/pocketbase-react .claude/skills/
 | [`pocketbase-admin-audit-pagination`](./skills/pocketbase-admin-audit-pagination/SKILL.md) | Immutable audit logging, standardized pagination/filter/sort contracts, N+1-free batch record loading, and composite SQLite indexes. |
 | [`marketplace-trust-and-moderation`](./skills/marketplace-trust-and-moderation/SKILL.md) | Two-level verification tiers/badges, listing lifecycle & automated checks, off-platform payment interstitials, messaging guardrails, plans/boosts/forfeiture, moderation UX, and policy pages. |
 | [`feature-doc-and-status-workflow`](./skills/feature-doc-and-status-workflow/SKILL.md) | Lightweight per-feature docs, bug reports with fix status (`docs/bugs/`), living onboarding-to-final-state app flows (`docs/flows/`), cross-linked status tracking, and Conventional Commits. |
+| [`modular-architecture-and-reuse`](./skills/modular-architecture-and-reuse/SKILL.md) | Framework-agnostic separation of concerns, clean file splitting, reuse-first audits, preferring proven packages over custom code, and lightweight custom UI component docs (`docs/components/`) that plug into `feature-doc-and-status-workflow`. |
 | [`commit-convention`](./skills/commit-convention/SKILL.md) | Conventional Commits format, semantic version bump rules, breaking change syntax, and PR title conventions. (Original [`commit.md`](./commit.md) is kept at the repo root.) |
 
 ## Contributing
